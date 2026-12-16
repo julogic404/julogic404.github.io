@@ -1,1 +1,7 @@
-
+{
+  "version": "1.0.0",
+  "changelog": "Beta.",
+  "force": false,
+  "min_supported": "1.0.0",
+  "apk_url": "#"
+}
