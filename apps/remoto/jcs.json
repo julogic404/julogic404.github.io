@@ -1,7 +1,7 @@
 {
-  "version": "1.2.1",
-  "changelog": "#",
+  "version": "2.3.1",
+  "changelog": "Atualizado",
   "force": false,
-  "min_supported": "1.2.1",
+  "min_supported": "2.3.1",
   "apk_url": "#"
 }
