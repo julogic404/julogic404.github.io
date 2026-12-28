@@ -1,1 +1,48 @@
-
+{
+  "version": 1,
+  "updatedAt": "2026-12-28",
+  "templates": [
+    {
+      "id": "login-mascote",
+      "name": "Login com Mascote",
+      "description": "Ecrã de login animado, com registo, recuperação e painel",
+      "zip": "#",
+      "sha256": "f0ca01a6b3eb47ade303f678c338624a7926b4ac7004651253dae672aea60801"
+    },
+    {
+      "id": "portfolio",
+      "name": "Portfólio",
+      "description": "Página pessoal com projectos e contactos",
+      "zip": "#",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "id": "loja",
+      "name": "Loja Online",
+      "description": "Catálogo de produtos com carrinho",
+      "zip": "#",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "id": "dashboard",
+      "name": "Dashboard",
+      "description": "Painel com cartões e gráficos",
+      "zip": "#",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "id": "landing",
+      "name": "Landing Page",
+      "description": "Página de apresentação de um produto",
+      "zip": "#",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "id": "blog",
+      "name": "Blog",
+      "description": "Lista de artigos e página de leitura",
+      "zip": "#",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ]
+}
