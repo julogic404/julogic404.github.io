@@ -3,46 +3,53 @@
   "updatedAt": "2026-12-28",
   "templates": [
     {
-      "id": "login-mascote",
-      "name": "Login com Mascote",
+      "id": "administrativo",
+      "name": "Administrativo + Login",
       "description": "Ecrã de login animado, com registo, recuperação e painel",
-      "zip": "#",
-      "sha256": "f0ca01a6b3eb47ade303f678c338624a7926b4ac7004651253dae672aea60801"
+      "zip": "https://github.com/julogic404/Julogic-Studio/releases/download/v1.1.1/administrativo.zip",
+      "sha256": "sha256:d84508e7af86c994fcaa2e7ebec60b0be26e84aefc36bb0df0d97066915d74db"
+    },
+    {
+      "id": "galeria",
+      "name": "Prisma",
+      "description": "Galeria de Fotos e Reprodução de Vídeo",
+      "zip": "https://github.com/julogic404/Julogic-Studio/releases/download/v1.1.1/galeria.zip",
+      "sha256": "sha256:b06faf4363d437e35bdb85ec77290f52afa9df2696a781e8454f732a54ea52a7"
+    },
+    {
+      "id": "institucional",
+      "name": "Vértice",
+      "description": "Modelo de página de serviços de design",
+      "zip": "https://github.com/julogic404/Julogic-Studio/releases/download/v1.1.1/institucional.zip",
+      "sha256": "sha256:04aea8883885a0f84d495c1ce3f3d95de0f88fd65e12cbef2664a62f6ce9b55c"
+    },
+    {
+      "id": "login",
+      "name": "Login Animado",
+      "description": "Painel de Login com mascote animada",
+      "zip": "https://github.com/julogic404/Julogic-Studio/releases/download/v1.1.1/login.zip",
+      "sha256": "sha256:75fb56aab264b1f09a924ea284c0655714311a287cee2bca15bbc16aa60b607b"
+    },
+    {
+      "id": "musica",
+      "name": "Onda Rara",
+      "description": "Página de reprodução de música",
+      "zip": "https://github.com/julogic404/Julogic-Studio/releases/download/v1.1.1/musica.zip",
+      "sha256": "sha256:b9556c852e5f4cd109afc0d5c02d8db3f009e978a0b1df4faacd8fc5f47a6a66"
+    },
+    {
+      "id": "noticia",
+      "name": "O Farol",
+      "description": "Modelo de site de notícias",
+      "zip": "https://github.com/julogic404/Julogic-Studio/releases/download/v1.1.1/noticias.zip",
+      "sha256": "sha256:89d4178ddce55408a22212de4ec0b70dc726742b74e87152d1f64a2fdc2977fa"
     },
     {
       "id": "portfolio",
       "name": "Portfólio",
-      "description": "Página pessoal com projectos e contactos",
-      "zip": "#",
-      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
-    },
-    {
-      "id": "loja",
-      "name": "Loja Online",
-      "description": "Catálogo de produtos com carrinho",
-      "zip": "#",
-      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
-    },
-    {
-      "id": "dashboard",
-      "name": "Dashboard",
-      "description": "Painel com cartões e gráficos",
-      "zip": "#",
-      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
-    },
-    {
-      "id": "landing",
-      "name": "Landing Page",
-      "description": "Página de apresentação de um produto",
-      "zip": "#",
-      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
-    },
-    {
-      "id": "blog",
-      "name": "Blog",
-      "description": "Lista de artigos e página de leitura",
-      "zip": "#",
-      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      "description": "Modelo de portfólio com projetos",
+      "zip": "https://github.com/julogic404/Julogic-Studio/releases/download/v1.1.1/portfolio.zip",
+      "sha256": "sha256:6e4b1f7f81c4de176879d88ad3da560b1c2440ffd47e81e21ea07259d7e8d1e1"
     }
   ]
 }
